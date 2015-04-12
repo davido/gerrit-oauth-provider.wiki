@@ -1,19 +1,6 @@
 ## Installation
 
-To build the plugin, Gerrit 2.10.1 release must be used. Given that plugin doesn't support standalone build mode yet, Gerrit must be cloned and build first. See the instructions and prerequisites for building Gerrit: <link>.
-
-to build the plugin, issue the following command:
-
-```
-  $ cd <gerrit>
-  $ buck build plugins/gerrit-oauth-provider
-```
-
-Binary artifact is
-
-```
-  $ ls -all plugins/gerrit-oauth-provider/gerrit-oauth-provider.jar
-```
+To build the plugin, Gerrit 2.10.2 release must be used. See [build.md](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/build.md) for build instructions.
 
 ## Obtaining provider authorizations
 
