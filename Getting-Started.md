@@ -1,6 +1,6 @@
 ## Installation
 
-To build the plugin, Gerrit 2.10.2 release must be used. See [build.md](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/build.md) for build instructions.
+To build the plugin against 2.10 API, branch `stable-2.10` must be used. See [build.md](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/build.md) for build instructions.
 
 ## Obtaining provider authorizations
 
