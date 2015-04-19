@@ -53,7 +53,7 @@ A. It isn't broken. It works. Check that you are using the correct branch `stabl
 
 Q. Why Gerrit doesn't start after setting the `auth.type = OAUTH`?
 
-A. You havn't installed the plugin or havn't configured any of the providers. Also verify that you have replaced the plugin name in the documentation:
+A. You havn't installed the plugin or havn't configured any of the providers. Also verify that you have replaced the plugin name in the [documentation](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/config.md):
 
 ```
 [plugin "@PLUGIN@-google-oauth"]
