@@ -40,6 +40,13 @@ Q. How to configure the proxy with this plugin?
 
 A. Check this [Proxy support request](https://github.com/davido/gerrit-oauth-provider/issues/24).
 
+Q. I would like to compile the plugin, but am failing to install/run `buck`.
+
+A. Then stop here and don't compile it yourself. I have uploaded plugin binaries for both 2.10 and 2.11 releases:
+
+* 2.10 https://github.com/davido/gerrit-oauth-provider/releases/tag/v0.3
+* 2.11 https://github.com/davido/gerrit-oauth-provider/releases/tag/v2.11
+
 Q. Why the compilation of the plugin is broken?
 
 A. It isn't broken. It works. Check that you are using the correct branch `stable-2.10` for Gerrit API 2.10.3.1 and master for Gerrit API 2.11. 
