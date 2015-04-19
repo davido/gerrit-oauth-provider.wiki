@@ -4,7 +4,7 @@ A. When you start from scratch then you probably want OAUTH. When you've used `n
 
 Q. Why linking of user identity from old Google's OpenID account to new OAuth account doesn't work for my site?
 
-A. It works. Verify that you'have configured the plugin correctly:
+A. It works. Verify that you have configured the plugin correctly:
 
 ```
   [plugin "gerrit-oauth-provider-google-oauth"]
@@ -12,7 +12,7 @@ A. It works. Verify that you'have configured the plugin correctly:
     link-to-existing-openid-accounts = true
 ```
 
-and that your domain remained the same as it was used with OpenID. Check the discussion in this issue: [Issue #2](https://github.com/davido/gerrit-oauth-provider/issues/2).
+and that your domain remained the same as it was with OpenID. Check the discussion in this issue: [Issue #2](https://github.com/davido/gerrit-oauth-provider/issues/2).
 
 Q. Why linking of user identities doesn't work from the UI?
 
@@ -39,3 +39,25 @@ A. You need to set `trustedOpenID`:
 Q. How to configure the proxy with this plugin?
 
 A. Check this [Proxy support request](https://github.com/davido/gerrit-oauth-provider/issues/24).
+
+Q. Why the compilation of the plugin is broken?
+
+A. It isn't broken. It works. Check that you are using the correct branch `stable-2.10` for Gerrit API 2.10.3.1 and master for Gerrit API 2.11. 
+
+Q. Why Gerrit doesn't start after setting the `auth.type = OAUTH`?
+
+A. You havn't installed the plugin or havn't configured any of the providers. Also verify that you have replaced the plugin name in the documentation:
+
+```
+[plugin "@PLUGIN@-google-oauth"]
+    client-id = "<client-id>"
+    client-secret = "<client-secret>"
+    link-to-existing-openid-accounts = true
+```
+
+The correct plugin name + suffix is:
+
+```
+  [plugin "gerrit-oauth-provider-google-oauth"]
+  [...]
+```
