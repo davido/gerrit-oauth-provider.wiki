@@ -32,7 +32,8 @@ Q. Why I am getting [identity is untrusted](https://github.com/davido/gerrit-oau
 A. You need to set `trustedOpenID`:
 
 ```
-  [oauth]
+  [auth]
+    type = OPENID
     trustedOpenID=^.*$
 ```
 
