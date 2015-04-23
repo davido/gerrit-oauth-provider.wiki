@@ -15,6 +15,6 @@ When GitHub and Google providers are configured, user is presented with provider
 
 ####OpenID
 
-When this `auth.type` is used, then so-called Hybrid OpenID+OAuth authentication method is activated. Because two hard coded OpenID providers are hard coded on login form, with this method selectiob form is always offered:
+When this `auth.type` is used, then so-called Hybrid OpenID+OAuth authentication method is activated. Because two hard coded OpenID providers are hard coded on login form, with this method selection form is always offered:
 
 ![Gerrit@OAuth2](https://i.imgur.com/IcCrChN.png)
