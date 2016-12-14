@@ -69,3 +69,7 @@ The correct plugin name + suffix is:
   [plugin "gerrit-oauth-provider-google-oauth"]
   [...]
 ```
+
+Q. Why Gerrit page hangs while trying to do "Sing In"?
+
+A. Slow RNG, on provider side. See https://github.com/davido/gerrit-oauth-provider/issues/40 for more detail how to increasy the entropy.
