@@ -34,6 +34,6 @@ The correct plugin name + suffix, e.g.:
   [...]
 ```
 
-Q. Why Gerrit page hangs while trying to do "Sing In"?
+Q. Why does the Gerrit page hang while trying to  "Sign In"?
 
 A. Slow RNG, on provider side. See https://github.com/davido/gerrit-oauth-provider/issues/40 for more detail how to increasy the entropy.
