@@ -36,7 +36,7 @@ The correct plugin name + suffix, e.g.:
 
 Q. I tried hard and double-checked all the configuration options from the previous answer, but gerrit still refuses to start?
 
-A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in addition set gitHttpProvider to `HTTP` in `oauth` configuration section:
+A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in addition set `oauth. gitBasicAuthPolicy` to `HTTP`:
 
 ```
 [auth]
