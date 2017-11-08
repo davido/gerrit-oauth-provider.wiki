@@ -34,6 +34,18 @@ The correct plugin name + suffix, e.g.:
   [...]
 ```
 
+Q. I tried hard and double-checked all the configuration options from the previous answer, but gerrit still refuses to start?
+
+A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in addition set gitHttpProvider to `HTTP` in `oauth` configuration section:
+
+```
+[auth]
+    type = OAUTH
+    gitBasicAuthPolicy = HTTP
+```
+
+See discussion in #84 for more details.
+
 Q. Why does the Gerrit page hang while trying to  "Sign In"?
 
 A. Slow RNG, on provider side. See https://github.com/davido/gerrit-oauth-provider/issues/40 for more detail how to increasy the entropy.
