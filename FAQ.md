@@ -44,8 +44,8 @@ A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in additi
     gitBasicAuthPolicy = HTTP
 ```
 
-See discussion in #84 for more details.
+See discussion in https://github.com/davido/gerrit-oauth-provider/issues/84 for more details.
 
 Q. Why does the Gerrit page hang while trying to  "Sign In"?
 
-A. Slow RNG, on provider side. See https://github.com/davido/gerrit-oauth-provider/issues/40 for more detail how to increasy the entropy.
+A. Slow RNG, on provider side. See https://github.com/davido/gerrit-oauth-provider/issues/40 for more detail how to increase the entropy.
