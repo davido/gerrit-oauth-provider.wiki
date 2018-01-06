@@ -51,11 +51,12 @@ Q. After upgrade to version (2.14.6) new users are created after login.
 A. As explained in this announcemenet,
 https://groups.google.com/d/topic/repo-discuss/zOUaxTvbmLE/discussion,
 external-id form was migrated in this plugin version from "4711" to
-"github-oauth:4711". New external ids are linked ot the exsisting users
-and the whole migration is done seamlessly. The prerequisite for it is:
+"github-oauth:4711". New external ids are linked to the exsisting users
+and the whole migration is done seamlessly. The prerequisite for it is
+to set this option:
 
 ```
-fix-legacy-user-id = true
+  fix-legacy-user-id = true
 ```
 
 for every provider configuration. See https://github.com/davido/gerrit-oauth-provider/issues/99
