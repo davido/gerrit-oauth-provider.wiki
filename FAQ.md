@@ -37,7 +37,7 @@ The correct plugin name + suffix, e.g.:
 Q. I tried hard and double-checked all the configuration options from the previous answer, but gerrit still refuses to start?
 
 A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in addition set `oauth. gitBasicAuthPolicy` to `HTTP`:
-
+.
 ```
 [auth]
     type = OAUTH
@@ -45,6 +45,21 @@ A. You tried hard? Try harder next time ;-) Since Gerrit 2.14 you must in additi
 ```
 
 See discussion in https://github.com/davido/gerrit-oauth-provider/issues/84 for more details.
+
+Q. After upgrade to version (2.14.6) new users are created after login.
+
+A. As explained in this announcemenet,
+https://groups.google.com/d/topic/repo-discuss/zOUaxTvbmLE/discussion,
+external-id form was migrated in this plugin version from "4711" to
+"github-oauth:4711". New external ids are linked ot the exsisting users
+and the whole migration is done seamlessly. The prerequisite for it is:
+
+```
+fix-legacy-user-id = true
+```
+
+for every provider configuration. See https://github.com/davido/gerrit-oauth-provider/issues/99
+for glory details.
 
 Q. Why does the Gerrit page hang while trying to  "Sign In"?
 
