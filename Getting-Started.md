@@ -37,7 +37,7 @@ secret.
 ### GitHub
 
 To obtain client-id and client-secret for GitHub OAuth, go to
-[Applications settings in your GitHub account](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/https://github.com/settings/applications):
+[Applications settings in your GitHub account](https://github.com/settings/applications):
 
 - Select "Register new application" and enter information about the
   application.
@@ -53,4 +53,24 @@ secret.
 
 ![Generated client id and secret](https://github.com/davido/gerrit-oauth-provider/blob/master/src/main/resources/Documentation/images/github-2.png)
 
+### Office365
+
+> Support was added in plugin v2.14.6.1
+
+To obtain client-id and client-secret for Office365 OAuth, go to
+[Application Registration Portal on Microsoft](https://apps.dev.microsoft.com/):
+
+- Go to 'Add an app'
+
+- Select your app name
+
+- Generate a new password
+
+- Use 'Application Id' as client-id and the password as client-secret
+
+- Click on 'Add Platform' > 'Web'
+
+- Select 'Allow implicit flow'
+
+- In 'Redirect URLs', 'Add URL' `<canonical-web-uri-of-gerrit>/oauth`
 
