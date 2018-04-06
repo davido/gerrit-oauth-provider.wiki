@@ -1,10 +1,13 @@
 ## Welcome to the OAuth provider plugin for Gerrit Code Review
 
 To use this plugin you need the most recent 2.10.3.1 or 2.11 Gerrit release.
-It exposes two OAuth providers:
+It exposes multiple OAuth providers:
 
 * GitHub OAuth provider
 * Google OAuth provider
+* GitLab OAuth provider
+* Office365 OAuth provider
+* Bitbucket OAuth provider
 
 The plugin supports two Gerrit authentication types (`auth.type`):
 
