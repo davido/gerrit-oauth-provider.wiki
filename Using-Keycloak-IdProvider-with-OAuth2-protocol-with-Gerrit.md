@@ -1,1 +1,0 @@
-See this step-by-step tutorial how to set Keycloak as OAuth2 provider for Gerrit.
